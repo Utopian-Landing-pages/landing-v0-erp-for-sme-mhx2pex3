@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERPro - Complete ERP Solution for Small & Medium Enterprises</title>
+    <meta name="description" content="Streamline your business operations with ERPro - the most comprehensive ERP solution designed specifically for SMEs. Boost efficiency, reduce costs, and scale your business.">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="ERPro - Complete ERP Solution for SMEs">
+    <meta property="og:description" content="Streamline your business operations with ERPro - the most comprehensive ERP solution designed specifically for SMEs.">
+    <meta property="og:image" content="https://source.unsplash.com/1200x630/business,office">
+    <meta property="og:url" content="https://erpro.com">
+    <meta property="og:type" content="website">
+    
+    <!-- Vercel Analytics -->
+    <script defer src="https://cdn.vercel-analytics.com/v1/script.js"></script>
+    <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .brand-primary { color: #ff0009; }
+        .bg-brand-primary { background-color: #ff0009; }
+        .brand-secondary { color: #ff0089; }
+        .bg-brand-secondary { background-color: #ff0089; }
+        .brand-accent { color: #ff7600; }
+        .bg-brand-accent { background-color: #ff7600; }
+        .border-brand-primary { border-color: #ff0009; }
+        .border-brand-secondary { border-color: #ff0089; }
+        .border-brand-accent { border-color: #ff7600; }
+        
+        .gradient-hero {
+            background: linear-gradient(135deg, #ff0009 0%, #ff0089 50%, #ff7600 100%);
+        }
+        
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-in-out;
+        }
+        
+        .animate-slide-up {
+            animation: slideUp 0.8s ease-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .counter {
+            font-weight: 700;
+            font-size: 2.5rem;
+        }
+        
+        .nav-link.active {
+            color: #ff0009;
+            font-weight: 600;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        
+        .pricing-card:hover {
+            transform: scale(1.02);
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-card {
+            background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+        }
+    </style>
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "ERPro",
+        "description": "Complete ERP Solution for Small & Medium Enterprises",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web-based",
+        "offers": {
+            "@type": "Offer",
+            "price": "99",
+            "priceCurrency": "USD"
+        }
+    }
+    </script>
+</head>
+<body class="bg-white">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-lg z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="#home" class="text-2xl font-bold brand-primary">ERPro</a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="nav-link text-gray-700 hover:text-gray-900 px-3 py-2 text-sm font-medium transition-colors">Home</a>
+                        <a href="#features" class="nav-link text-gray-700 hover:text-gray-900 px-3 py-2 text-sm font-medium transition-colors">Features</a>
+                        <a href="#about" class="nav-link text-gray-700 hover:text-gray-900 px-3 py-2 text-sm font-medium transition-colors">About</a>
+                        <a href="#pricing" class="nav-link text-gray-700 hover:text-gray-900 px-3 py-2 text-sm font-medium transition-colors">Pricing</a>
+                        <a href="#testimonials" class="nav-link text-gray-700 hover:text-gray-900 px-3 py-2 text-sm font-medium transition-colors">Testimonials</a>
+                        <a href="#faq" class="nav-link text-gray-700 hover:text-gray-900 px-3 py-2 text-sm font-medium transition-colors">FAQ</a>
+                        <a href="#contact" class="nav-link text-gray-700 hover:text-gray-900 px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                    </div>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="hidden md:block">
+                    <a href="#contact" class="bg-brand-primary text-white px-6 py-2 rounded-lg font-medium hover:opacity-90 transition-opacity">Get Started</a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-gray-900 focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900">Home</a>
+                <a href="#features" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900">Features</a>
+                <a href="#about" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900">About</a>
+                <a href="#pricing" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900">Pricing</a>
+                <a href="#testimonials" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900">Testimonials</a>
+                <a href="#faq" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900">FAQ</a>
+                <a href="#contact" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900">Contact</a>
+                <a href="#contact" class="block mx-3 mt-4 bg-brand-primary text-white px-6 py-2 rounded-lg font-medium text-center">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-16 min-h-screen flex items-center gradient-hero">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="text-white animate-fade-in">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                        Streamline Your Business with <span class="text-yellow-300">ERPro</span>
+                    </h1>
+                    <p class="text-xl md:text-2xl mb-8 text-white/90 leading-relaxed">
+                        The complete ERP solution designed specifically for small and medium enterprises. Boost efficiency, reduce costs, and scale your business seamlessly.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="bg-white text-gray-900 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-gray-100 transition-colors text-center">
+                            Start Free Trial
+                        </a>
+                        <a href="#features" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-gray-900 transition-colors text-center">
+                            Learn More
+                        </a>
+                    </div>
+                    
+                    <!-- Trust Indicators -->
+                    <div class="mt-12 pt-8 border-t border-white/20">
+                        <p class="text-white/80 mb-4">Trusted by 10,000+ businesses worldwide</p>
+                        <div class="flex items-center space-x-8">
+                            <div class="text-center">
+                                <div class="counter text-white" data-target="10000">0</div>
+                                <div class="text-white/80 text-sm">Active Users</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="counter text-white" data-target="99">0</div>
+                                <div class="text-white/80 text-sm">% Uptime</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="counter text-white" data-target="24">0</div>
+                                <div class="text-white/80 text-sm">Countries</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="animate-slide-up">
+                    <img src="https://source.unsplash.com/800x600/business,dashboard,analytics" alt="ERP Dashboard" class="rounded-2xl shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Powerful Features for Modern Businesses</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Everything you need to manage your business operations efficiently in one integrated platform</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="feature-card bg-white p-8 rounded-xl shadow-lg">
+                    <div class="w-16 h-16 bg-brand-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 brand-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2
